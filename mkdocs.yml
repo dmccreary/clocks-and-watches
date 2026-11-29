@@ -441,6 +441,8 @@ nav:
     - Generating a FAQ: prompts/07-faq.md
     - Generating a Glossary of Terms: prompts/08-glossary.md
     - OLED Code Generation: prompts/09-oled-test.md
+  - Appendices:
+    - Speaker Purchasing Guide: appendices/speaker-purchasing-guide.md
   - Glossary: glossary.md
   - FAQ: faq.md
   - References: references.md
