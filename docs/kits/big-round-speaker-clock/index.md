@@ -65,6 +65,7 @@ exactly which part. The last two are the finished clocks.
 | **Round color display** | The clock face: 2.1 inches across, 360 × 360 **pixels**. A chip on the back called the **GC9B72** turns the Pico's messages into pictures. |
 | **MAX98357A amplifier board** | Turns the Pico's sound data into a signal strong enough to drive a speaker. It is only an amplifier: it has **no microphone**. |
 | **Small speaker** | Plays the chimes, beeps, and alarms. |
+| *(optional, untested)* **1511 micro speaker, wired** | A 15x11x3.5 mm option. [AliExpress listing](https://www.aliexpress.us/item/3256810014429060.html), about $1.38 each (2-pack $2.75). Pick a wired-lead variant. |
 | **Three push buttons** | **MODE**, **UP**, and **DOWN**. |
 | **Breadboard, wires, and a USB cable** | Connect everything without soldering, and power the Pico. |
 

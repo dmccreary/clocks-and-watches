@@ -58,6 +58,7 @@ Everything in the [GC9B72 kit](../sw-gc9b72/index.md#whats-in-the-kit), plus:
 |---|---|
 | **MAX98357A I2S amplifier board** | Takes digital audio from the Pico and drives a speaker directly. |
 | **Mini speaker, square, ultra-thin, "3525/2535" size** | The kit's speaker, bought on AliExpress as "3W 4 Ohm / 2W 8 Ohm Mini Speaker ... 89dB 20KHz" (listing screenshot: [img/speaker-on-aliexpress.png](img/speaker-on-aliexpress.png)). It was $2.80 for the 1-piece option shown, and the listing also sells 5, 10, and 20 packs. See [About the speaker](#about-the-speaker). |
+| *(optional, untested)* **1511 micro speaker, wired** | A 15x11x3.5 mm option for tight builds. [AliExpress listing](https://www.aliexpress.us/item/3256810014429060.html), about $1.38 each (2-pack $2.75). Pick a wired-lead variant. |
 | *(optional)* **16 MB flash board** | A Pico-sized board with 16 MB of flash and PSRAM, such as the Pimoroni Pico Plus 2 W **(verify MicroPython support)**. Only needed for lots of recorded speech. See [Audio](04-audio.md). |
 
 The kit already runs on a **Pico 2 W** (RP2350, 520 KB RAM, 4 MB flash).
