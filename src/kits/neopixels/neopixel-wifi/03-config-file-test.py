@@ -54,6 +54,8 @@ REQUIRED = (
     ("SYNC_INTERVAL_HOURS", lambda v: is_int(v) and 1 <= v <= 24 * 7, "1 to 168"),
     ("DIGIT_COLOR", is_color, "(red, green, blue), each 0-255"),
     ("COLON_COLOR", is_color, "(red, green, blue), each 0-255"),
+    ("RAINBOW_LEVEL", lambda v: is_int(v) and 1 <= v <= 255, "1 to 255"),
+    ("RAINBOW_SPEED", lambda v: is_int(v) and 1 <= v <= 50, "1 to 50"),
 )
 
 for name, test, should_be in REQUIRED:
@@ -96,6 +98,8 @@ for name in ("DIGIT_COLOR", "COLON_COLOR"):
     if is_color(color) and sum(color) > 150:
         print("  NOTE: {} is bright -- all 74 pixels on may draw more than "
               "USB can supply".format(name))
+if is_int(getattr(config, "RAINBOW_LEVEL", None)) and config.RAINBOW_LEVEL > 80:
+    print("  NOTE: RAINBOW_LEVEL is bright -- keep it under about 60 on USB power")
 
 # ---- secrets.py ---------------------------------------------------------
 try:

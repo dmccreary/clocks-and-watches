@@ -41,7 +41,8 @@ power outages.
 | 13-brightness-buttons.py | Pick a color and brightness for `DIGIT_COLOR` |
 | 14-rtc-temperature.py | The DS3231's built-in thermometer on the display |
 | 15-rtc-clock-no-wifi.py | A clock from the RTC alone -- tests the coin cell |
-| 20-main-template.py | The full clock: RTC at start-up, internet sync, nightly re-sync |
+| 16-wifi-scan-monitor.py | Scans every 10 s for 5 minutes to see whether your network (or every network) drops out |
+| 20-main-template.py | The full clock: RTC at start-up, internet sync, nightly re-sync; Button 1 toggles rainbow mode |
 
 ## Modules
 

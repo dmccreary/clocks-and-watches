@@ -16,7 +16,8 @@ RTC_I2C_SDA_PIN = 2    # GPIO pin for I2C SDA
 RTC_I2C_SCL_PIN = 3    # GPIO pin for I2C SCL
 RTC_I2C_BUS = 1        # GP2 and GP3 belong to the Pico's I2C bus 1 (I2C1)
 
-# Buttons for mostly testing purposes, not used in the main code since we now have WiFi control
+# Buttons for mostly testing purposes. In the main clock (lab 20), Button 1
+# turns rainbow mode on and off; Button 2 is free for your own features.
 # Each button connects its GPIO pin to GND. The internal pull-up resistor
 # holds the pin at 1, and pressing the button pulls it to 0.
 BUTTON1_PIN = 14  # GPIO pin for the blue Button 1
@@ -42,3 +43,8 @@ SYNC_INTERVAL_HOURS = 24
 # full white draw over 4 amps, far more than USB can supply.
 DIGIT_COLOR = (10, 10, 10)  # dim white, the color of the original clock
 COLON_COLOR = (10, 10, 10)
+
+# Rainbow mode (Button 1 in the main clock): how bright the rainbow is
+# (0-255), and how fast it flows (steps around the color wheel per frame).
+RAINBOW_LEVEL = 30
+RAINBOW_SPEED = 3

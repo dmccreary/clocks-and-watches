@@ -16,9 +16,39 @@ import ntptime
 import config
 
 
+# ---- connection status --------------------------------------------------
+# wlan.status() returns a number. These are the Pico W's values, with a
+# short code and what each one means.
+STATUS_NAMES = {
+    0: ("link-down", "not connected"),
+    1: ("joining", "asking the router to let us in"),
+    2: ("no-ip", "joined, waiting for the router to hand out an IP address"),
+    3: ("got-ip", "connected"),
+    -1: ("join-failed", "the router stopped answering partway through joining"),
+    -2: ("no-ap-found", "the radio couldn't hear the network, so the "
+                        "password was never tried"),
+    -3: ("wrong-password", "the router answered, but turned down the password"),
+}
+
+
+def status_name(status):
+    """'no-ap-found' for status -2, and so on."""
+    return STATUS_NAMES.get(status, ("status-{}".format(status), ""))[0]
+
+
+def status_meaning(status):
+    return STATUS_NAMES.get(status, ("", "unknown status"))[1]
+
+
+# The status of each failed try during the last connect(), so a lab can
+# explain what went wrong even when a later try worked.
+last_failures = []
+
+
 def connect(timeout_s=15, tries=3, verbose=True):
     """Join the WiFi network in secrets.py. Returns the WLAN object, or
     None if secrets.py is missing or the network never answers."""
+    last_failures.clear()
     try:
         import secrets
     except ImportError:
@@ -48,8 +78,13 @@ def connect(timeout_s=15, tries=3, verbose=True):
                 print("Connected, IP address", wlan.ifconfig()[0])
             return wlan
 
+        status = wlan.status()
+        if status >= 0:
+            status = -1                 # timed out while still joining
+        last_failures.append(status)
         if verbose:
-            print("  failed, status", wlan.status())
+            print("  failed: {} (status {}) -- {}".format(
+                status_name(status), status, status_meaning(status)))
         # Switching the radio off and on again often fixes a failed try.
         wlan.disconnect()
         wlan.active(False)
@@ -59,6 +94,45 @@ def connect(timeout_s=15, tries=3, verbose=True):
 
     wlan.active(False)
     return None
+
+
+# ---- signal strength -------------------------------------------------
+# WiFi signal strength (RSSI) is measured in dBm, a negative number: the
+# closer to zero, the stronger. Every 10 dBm weaker is 10 times less power,
+# so -50 dBm is 100 times stronger than -70 dBm.
+#
+# (weakest dBm for this rating, code, bars out of 5, description)
+SIGNAL_RATINGS = (
+    (-50, "excellent-signal", 5,
+     "As strong as WiFi gets -- the clock is very close to the router."),
+    (-60, "strong-signal", 4,
+     "Fast and reliable."),
+    (-67, "good-signal", 3,
+     "Reliable. -67 dBm is the usual target for video calls, so a clock "
+     "that only asks for the time once a day has plenty."),
+    (-75, "medium-signal", 2,
+     "Works for the clock, but joining can take a few tries and may "
+     "sometimes fail. Moving it closer to the router would help."),
+    (-85, "poor-signal", 1,
+     "Connections often fail or drop. Move the clock closer to the "
+     "router, or away from metal and thick walls."),
+    (-200, "no-signal", 0,
+     "Too weak to connect. The router is out of range."),
+)
+
+
+def signal_rating(rssi):
+    """(code, bars, description) for a signal strength in dBm."""
+    for weakest, code, bars, description in SIGNAL_RATINGS:
+        if rssi >= weakest:
+            return code, bars, description
+    return SIGNAL_RATINGS[-1][1:]
+
+
+def signal_bars(rssi):
+    """A text bar graph like a phone's: [###--] for 3 bars out of 5."""
+    bars = signal_rating(rssi)[1]
+    return "[" + "#" * bars + "-" * (5 - bars) + "]"
 
 
 def disconnect(wlan):

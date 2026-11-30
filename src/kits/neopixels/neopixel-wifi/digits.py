@@ -57,6 +57,21 @@ COLON_PIXELS = (42, 43)
 HOUR_TENS_PIXELS = tuple(range(65, 74))
 
 
+def wheel(pos, level):
+    """A color around the color wheel: 0 is red, 85 green, 170 blue, and
+    back to red at 255. level (0-255) sets how bright it is."""
+    pos %= 255
+    if pos < 85:
+        r, g, b = 255 - pos * 3, pos * 3, 0
+    elif pos < 170:
+        pos -= 85
+        r, g, b = 0, 255 - pos * 3, pos * 3
+    else:
+        pos -= 170
+        r, g, b = pos * 3, 0, 255 - pos * 3
+    return (r * level // 255, g * level // 255, b * level // 255)
+
+
 class Display:
     def __init__(self, color=None, colon_color=None):
         self.strip = NeoPixel(Pin(config.NEOPIXEL_PIN), config.NUMBER_PIXELS)
@@ -94,16 +109,28 @@ class Display:
         for i in HOUR_TENS_PIXELS:
             self.strip[i] = (color or self.color) if on else OFF
 
-    def show_time(self, hour, minute, colon=True, color=None):
+    def show_time(self, hour, minute, colon=True, color=None, write=True):
         """Show a 24-hour time (hour 0-23) as 12-hour time: 13:05 -> 1:05.
         The display has no '2' in the hour tens place, so 24-hour time
-        can't be shown."""
+        can't be shown. Pass write=False to change the pixels without
+        sending them yet (to recolor them with rainbow() first, say)."""
         hour12 = hour % 12 or 12
         self.set_hour_tens(hour12 >= 10, color)
         self.set_digit(HOUR_ONES_START, hour12 % 10, color)
         self.set_colon(colon, color)
         self.set_digit(MINUTE_TENS_START, minute // 10, color)
         self.set_digit(MINUTE_ONES_START, minute % 10, color)
+        if write:
+            self.strip.write()
+
+    def rainbow(self, offset, level, skip=()):
+        """Recolor every lit pixel with a rainbow that runs along the strip.
+        Change offset (0-254) a little each frame to make the colors flow.
+        Pixels in skip keep their color."""
+        n = config.NUMBER_PIXELS
+        for i in range(n):
+            if i not in skip and self.strip[i] != OFF:
+                self.strip[i] = wheel(i * 255 // n + offset, level)
         self.strip.write()
 
     def show_number(self, n, color=None):
