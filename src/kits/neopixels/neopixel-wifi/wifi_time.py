@@ -45,9 +45,14 @@ def status_meaning(status):
 last_failures = []
 
 
-def connect(timeout_s=15, tries=3, verbose=True):
+def connect(timeout_s=15, tries=5, verbose=True):
     """Join the WiFi network in secrets.py. Returns the WLAN object, or
-    None if secrets.py is missing or the network never answers."""
+    None if secrets.py is missing or the network never answers.
+
+    Five tries, because some routers (Xfinity gateways with band steering,
+    for one) ignore a 2.4 GHz-only device's first requests, hoping it will
+    move to 5 GHz. The Pico W can't, so it has to keep asking -- on the
+    kit's test router the third try usually works."""
     last_failures.clear()
     try:
         import secrets
@@ -133,6 +138,19 @@ def signal_bars(rssi):
     """A text bar graph like a phone's: [###--] for 3 bars out of 5."""
     bars = signal_rating(rssi)[1]
     return "[" + "#" * bars + "-" * (5 - bars) + "]"
+
+
+def joined_channel(wlan):
+    """The WiFi channel we are connected on, or None if this firmware
+    can't tell us."""
+    try:
+        channel = wlan.config("channel")
+    except (ValueError, OSError, TypeError):
+        return None
+    # 2.4 GHz WiFi uses channels 1-14; anything else isn't a real answer.
+    if isinstance(channel, int) and 1 <= channel <= 14:
+        return channel
+    return None
 
 
 def disconnect(wlan):

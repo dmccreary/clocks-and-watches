@@ -29,7 +29,7 @@
 # (16-wifi-scan-monitor.py) to watch the airwaves for a few minutes.
 
 NAME = "07-wifi-secrets-test.py"
-VERSION = "1.2"
+VERSION = "1.3"
 print("{} v{}".format(NAME, VERSION))
 
 import time
@@ -113,7 +113,19 @@ if mine:
     if others:
         print("  {} other network(s) share channel {} -- usually fine for a clock".format(
             len(others), channel))
-else:
+# If the radio heard plenty of OTHER networks but never yours, the radio
+# is fine -- your router is choosing not to answer the Pico's scans. That
+# is what "band steering" does: routers that use one name for 2.4 GHz and
+# 5 GHz ignore a device's first 2.4 GHz requests, hoping it will switch to
+# 5 GHz. The Pico W only has 2.4 GHz, so it has to keep asking.
+band_steering = not mine and len(found) >= 3
+if band_steering:
+    print("  NOTE: '{}' was not heard in {} scans, but {} other networks were.".format(
+        ssid, SCANS, len(found)))
+    print("        The radio is fine -- your router is ignoring the Pico's scans.")
+    print("        That's what band steering does (one name for 2.4 and 5 GHz).")
+    print("        The join below keeps asking until the router answers.")
+elif not mine:
     print("  NOTE: '{}' was not heard in {} scans. If it is spelled right (it "
           "is case-sensitive)".format(ssid, SCANS))
     print("        and is a 2.4 GHz network, the radio may just be missing it --")
@@ -138,7 +150,15 @@ if failures:
     print("joined after {} failed tr{}: {}".format(
         len(failures), "y" if len(failures) == 1 else "ies",
         ", ".join(wifi_time.status_name(f) for f in failures)))
-    if all(f == -2 for f in failures):
+    if all(f == -2 for f in failures) and band_steering:
+        # The scans heard everyone but your router, and the router only
+        # answered after being asked several times: band steering.
+        print("  The password is fine. Your router ignored the first {} request(s)".format(
+            len(failures)))
+        print("  and the scans, then answered -- the pattern of band steering. The")
+        print("  clock keeps asking (5 tries), so it still works. To stop it, give")
+        print("  the 2.4 GHz band its own name in the router's settings or app.")
+    elif all(f == -2 for f in failures):
         # The password was fine (it worked in the end); the radio simply
         # couldn't hear the router on the first tries.
         print("  The password is fine -- the radio just couldn't hear the router")
@@ -148,6 +168,15 @@ if failures:
         print("  interference, or the Pico's radio).")
 ip, netmask, gateway, dns = wlan.ifconfig()
 print("connected in {:.1f} s".format(took))
+joined = wifi_time.joined_channel(wlan)
+if joined is None:
+    print("channel    : (this firmware can't say)")
+else:
+    print("channel    : {}".format(joined))
+    if mine and mine[0][2] != joined:
+        print("  NOTE: the scan heard '{}' on channel {}, but we joined on {} --"
+              .format(ssid, mine[0][2], joined))
+        print("        the router changed channel in between")
 print("IP address : {}".format(ip))
 print("gateway    : {}".format(gateway))
 print("DNS server : {}".format(dns))

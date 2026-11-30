@@ -5,7 +5,7 @@
 # clock in degrees Fahrenheit, and prints it in C and F.
 #
 # A DS1307 module has no thermometer, so this lab shows a meaningless
-# number on one.
+# number on one. Lab 17 tells you which chip you have.
 #
 # Breathe on the RTC module and watch the number rise (it can take up
 # to a minute to change). Press Stop to end.
