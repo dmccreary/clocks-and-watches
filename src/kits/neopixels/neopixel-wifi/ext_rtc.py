@@ -19,6 +19,7 @@
 #     rtc = ext_rtc.ExternalRTC()
 #     print(rtc.datetime())   # (year, month, day, hour, minute, second, weekday)
 
+import time
 from machine import I2C, Pin, RTC
 import config
 
@@ -105,9 +106,37 @@ class ExternalRTC:
         self.i2c.writeto_mem(self.address, REG_SECONDS, data)
         self.clear_oscillator_stop_flag()
 
+    # ---- which chip is it? -------------------------------------------------
+    # Reading registers one after another, the chip moves to the next one
+    # by itself, and after its LAST register wraps round to 0x00: after 19
+    # registers on a DS3231 (0x00-0x12), after 64 on a DS1307 (0x00-0x3F).
+    # So read 72 in a row and see where the time registers come round
+    # again. Lab 17 explains this in more detail.
+
+    WRAP_READ = 72          # enough to see the DS1307 wrap at 64, plus 7 + 1
+
+    def read_wrap(self):
+        """(period, raw): where the registers wrap (19, 64, or None if
+        neither), and the 72 bytes read. Only reads -- changes nothing."""
+        raw = b""
+        for _ in range(5):
+            raw = self.i2c.readfrom_mem(self.address, REG_SECONDS, self.WRAP_READ)
+            for period in (19, 64):
+                # The seven time registers must repeat exactly. If the
+                # seconds tick over mid-read they won't, so read again.
+                if raw[period:period + 7] == raw[0:7]:
+                    return period, raw
+            time.sleep_ms(50)
+        return None, raw
+
+    def chip_type(self):
+        """'DS3231', 'DS1307', or None if it is neither."""
+        return {19: "DS3231", 64: "DS1307"}.get(self.read_wrap()[0])
+
     # ---- DS3231-only features -------------------------------------------
     # On a DS1307, registers 0x0E-0x12 are ordinary battery-backed RAM, so
-    # these read meaningless numbers there but do no harm.
+    # these read meaningless numbers there but do no harm. Check
+    # chip_type() == "DS3231" before trusting them.
 
     def oscillator_stopped(self):
         """DS3231: True if the clock stopped at some point since it was last

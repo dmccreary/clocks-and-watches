@@ -29,10 +29,9 @@
 # Lab 18 measures how accurate the chip really is.
 
 NAME = "17-rtc-chip-test.py"
-VERSION = "1.1"
+VERSION = "1.2"
 print("{} v{}".format(NAME, VERSION))
 
-import time
 import config
 import ext_rtc
 
@@ -40,7 +39,6 @@ rtc = ext_rtc.ExternalRTC()
 if not rtc.present():
     print("FAIL -- no RTC at {}. Run lab 02.".format(hex(config.RTC_I2C_ADDRESS)))
     raise SystemExit
-i2c, address = rtc.i2c, rtc.address
 
 
 def hexes(data):
@@ -48,21 +46,10 @@ def hexes(data):
 
 
 # ---- 1. find where the registers wrap around ------------------------------
-# If the seconds tick over in the middle of a read, the copies won't
-# match; read again (a 72-byte read takes about 7 ms).
-COUNT = 72              # enough to see the DS1307 wrap at 64, plus 7 + 1
-period = None
-for attempt in range(5):
-    raw = i2c.readfrom_mem(address, 0x00, COUNT)
-    for p in (19, 64):
-        # The time registers (seconds, minutes, hours, day, date, month,
-        # year) must repeat exactly at the wrap point.
-        if raw[p:p + 7] == raw[0:7]:
-            period = p
-            break
-    if period is not None:
-        break
-    time.sleep_ms(50)
+# ext_rtc.read_wrap() reads 72 registers in a row and finds where the
+# seven time registers come round again. (If the seconds tick over in the
+# middle of a read, the copies won't match, so it reads again.)
+period, raw = rtc.read_wrap()
 
 print()
 print("First 24 registers read in one go:")
@@ -70,7 +57,8 @@ print("  0x00: " + hexes(raw[0:8]))
 print("  0x08: " + hexes(raw[8:16]))
 print("  0x10: " + hexes(raw[16:24]))
 if period is None:
-    print("The time registers never came round again in a {}-register read.".format(COUNT))
+    print("The time registers never came round again in a {}-register read.".format(
+        rtc.WRAP_READ))
 else:
     print("The time registers came round again after {} registers.".format(period))
 
