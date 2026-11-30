@@ -25,16 +25,19 @@
 #   yellow  good-signal or medium-signal
 #   red     poor-signal or no-signal (all digits red: WiFi didn't connect)
 #
-# Press Button 1 (blue, on the back) to turn rainbow mode on or off: the
-# digits fill with a rainbow that flows along the strip. RAINBOW_LEVEL and
-# RAINBOW_SPEED in config.py set its brightness and speed, and
-# RAINBOW_ON_START sets whether the clock starts in rainbow mode.
+# The buttons on the back step through the color modes in config.py:
+#   Button 1 (blue)    next mode      Button 2 (yellow)   previous mode
+#   0 rainbow  1 yellow  2 orange  3 green  4 blue  5 cyan  6 purple
+#   7 red      8 white
+# Mode 0 is a rainbow that flows along the strip (RAINBOW_LEVEL and
+# RAINBOW_SPEED set its brightness and speed). START_MODE sets the mode the
+# clock starts in, and COLOR_MODES lists them -- add your own there.
 #
 # This is a template: look for "ADD YOUR OWN" below for places to add
 # features, such as remote control over WiFi.
 
 NAME = "20-main-template.py"
-VERSION = "1.3"
+VERSION = "1.4"
 print("{} v{}".format(NAME, VERSION))
 
 import time
@@ -63,7 +66,8 @@ SIGNAL_SHOW_SECONDS = 3
 display = digits.Display()
 display.clear()
 
-rainbow_button = Pin(config.BUTTON1_PIN, Pin.IN, Pin.PULL_UP)
+next_button = Pin(config.BUTTON1_PIN, Pin.IN, Pin.PULL_UP)
+previous_button = Pin(config.BUTTON2_PIN, Pin.IN, Pin.PULL_UP)
 
 # ---- the RTC ------------------------------------------------------------
 rtc = ext_rtc.ExternalRTC()
@@ -169,33 +173,39 @@ t = now()
 display.show_time(t[3], t[4])
 sync(startup=True)
 
-# ---- rainbow mode --------------------------------------------------------
-rainbow_mode = config.RAINBOW_ON_START
+# ---- color modes ----------------------------------------------------------
+mode = config.START_MODE
 rainbow_offset = 0
-button_was_down = False
+was_down = {}                   # button -> was it down last time we looked?
 
 
-def rainbow_button_pressed():
-    """True once each time Button 1 goes down (not again until it is
-    released), so holding it doesn't flip the mode back and forth."""
-    global button_was_down
-    down = rainbow_button.value() == 0
-    if down and not button_was_down:
+def pressed(button):
+    """True once each time a button goes down (not again until it is
+    released), so holding it doesn't race through the modes."""
+    down = button.value() == 0
+    if down and not was_down.get(button):
         time.sleep_ms(20)               # debounce: let the contacts settle
-        down = rainbow_button.value() == 0
-    pressed = down and not button_was_down
-    button_was_down = down
-    return pressed
+        down = button.value() == 0
+    is_new_press = down and not was_down.get(button)
+    was_down[button] = down
+    return is_new_press
+
+
+def is_rainbow():
+    return config.COLOR_MODES[mode][1] is None
 
 
 def draw(t):
-    """Show time t in the plain colors, or in the flowing rainbow."""
+    """Show time t in the current mode's color, or in the flowing rainbow."""
     global rainbow_offset
     colon_on = t[5] % 2 == 0
-    display.colon_color = config.COLON_COLOR if last_sync_ok else FAILED_COLON
-    if not rainbow_mode:
+    color = config.COLOR_MODES[mode][1]
+    if color is not None:
+        display.color = color
+        display.colon_color = color if last_sync_ok else FAILED_COLON
         display.show_time(t[3], t[4], colon=colon_on)
         return
+    display.colon_color = config.COLON_COLOR if last_sync_ok else FAILED_COLON
     display.show_time(t[3], t[4], colon=colon_on, write=False)
     # A red "sync failed" colon stays red so you can still see it.
     skip = () if last_sync_ok else digits.COLON_PIXELS
@@ -203,21 +213,25 @@ def draw(t):
     rainbow_offset = (rainbow_offset + config.RAINBOW_SPEED) % 255
 
 
+print("mode {}: {}".format(mode, config.COLOR_MODES[mode][0]))
+
+
 # ---- main loop ------------------------------------------------------------
 # ticks_ms() wraps around after about 12 days; ticks_diff() handles that,
 # so the "minutes since last sync" stays right forever.
 last_second = -1
 while True:
-    if rainbow_button_pressed():
-        rainbow_mode = not rainbow_mode
-        print("rainbow mode", "on" if rainbow_mode else "off")
+    step = 1 if pressed(next_button) else -1 if pressed(previous_button) else 0
+    if step:
+        mode = (mode + step) % len(config.COLOR_MODES)
+        print("mode {}: {}".format(mode, config.COLOR_MODES[mode][0]))
         last_second = -1                # redraw right away
 
     t = now()
     new_second = t[5] != last_second
-    # Plain mode only redraws once a second; the rainbow redraws every
+    # A plain color only redraws once a second; the rainbow redraws every
     # pass through the loop so its colors keep flowing.
-    if new_second or rainbow_mode:
+    if new_second or is_rainbow():
         draw(t)
 
     if new_second:
@@ -226,9 +240,8 @@ while True:
             print(ext_rtc.format_time(t))
 
         # ADD YOUR OWN once-a-second features here, for example:
-        #   - change DIGIT_COLOR at night to dim the clock
+        #   - switch to a dimmer mode at night
         #   - chime on the hour
-        #   - use Button 2 (config.BUTTON2_PIN) for a mode of your own
 
         if sync_due(t):
             sync()
@@ -236,4 +249,4 @@ while True:
     # ADD YOUR OWN fast-polling features here, for example checking for
     # commands from a web page or phone over WiFi. Keep this loop quick:
     # the display only updates when it gets back to the top.
-    time.sleep_ms(20 if rainbow_mode else 50)
+    time.sleep_ms(20 if is_rainbow() else 50)

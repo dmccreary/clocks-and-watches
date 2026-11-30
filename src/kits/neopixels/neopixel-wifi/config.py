@@ -17,7 +17,7 @@ RTC_I2C_SCL_PIN = 3    # GPIO pin for I2C SCL
 RTC_I2C_BUS = 1        # GP2 and GP3 belong to the Pico's I2C bus 1 (I2C1)
 
 # Buttons for mostly testing purposes. In the main clock (lab 20), Button 1
-# turns rainbow mode on and off; Button 2 is free for your own features.
+# steps forward through the COLOR_MODES below and Button 2 steps back.
 # Each button connects its GPIO pin to GND. The internal pull-up resistor
 # holds the pin at 1, and pressing the button pulls it to 0.
 BUTTON1_PIN = 14  # GPIO pin for the blue Button 1
@@ -44,9 +44,25 @@ SYNC_INTERVAL_HOURS = 24
 DIGIT_COLOR = (10, 10, 10)  # dim white, the color of the original clock
 COLON_COLOR = (10, 10, 10)
 
-# Rainbow mode (Button 1 in the main clock): how bright the rainbow is
+# Rainbow mode (mode 0 in the main clock): how bright the rainbow is
 # (0-255), and how fast it flows (steps around the color wheel per frame,
 # about 30 frames a second: 1 takes about 8 seconds to go all the way round).
 RAINBOW_LEVEL = 30
 RAINBOW_SPEED = 1
-RAINBOW_ON_START = True   # True: the clock starts in rainbow mode
+
+# The main clock's color modes. Button 1 steps forward through them, Button 2
+# steps back, and both wrap around. None means the flowing rainbow. Add,
+# remove or reorder modes freely; each color is (red, green, blue), 0-255,
+# kept dim (30 or less) like the rainbow.
+COLOR_MODES = (
+    ("rainbow", None),          # mode 0
+    ("yellow", (30, 22, 0)),    # mode 1
+    ("orange", (30, 8, 0)),     # mode 2
+    ("green", (0, 30, 0)),      # mode 3
+    ("blue", (0, 0, 30)),       # mode 4
+    ("cyan", (0, 25, 25)),      # mode 5
+    ("purple", (20, 0, 30)),    # mode 6
+    ("red", (30, 0, 0)),        # mode 7
+    ("white", (20, 20, 20)),    # mode 8
+)
+START_MODE = 0                  # the mode the clock starts in: 0 = rainbow

@@ -44,7 +44,7 @@ power outages.
 | 16-wifi-scan-monitor.py | Scans every 10 s for 5 minutes to see whether your network (or every network) drops out |
 | 17-rtc-chip-test.py | Tells a DS3231 from a DS1307 by where its registers wrap around (19 vs 64) |
 | 18-rtc-accuracy-test.py | Measures the RTC's drift in ppm against internet time over an hour |
-| 20-main-template.py | The full clock: RTC at start-up, internet sync, nightly re-sync; Button 1 toggles rainbow mode |
+| 20-main-template.py | The full clock: RTC at start-up, internet sync, nightly re-sync; the buttons step through 9 color modes (0 = rainbow) |
 
 ## Runs on your computer
 

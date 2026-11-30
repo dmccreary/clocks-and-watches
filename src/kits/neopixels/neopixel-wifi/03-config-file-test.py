@@ -5,7 +5,7 @@
 # confusing error deep inside some other lab.
 
 NAME = "03-config-file-test.py"
-VERSION = "1.0"
+VERSION = "1.1"
 print("{} v{}".format(NAME, VERSION))
 
 try:
@@ -56,7 +56,12 @@ REQUIRED = (
     ("COLON_COLOR", is_color, "(red, green, blue), each 0-255"),
     ("RAINBOW_LEVEL", lambda v: is_int(v) and 1 <= v <= 255, "1 to 255"),
     ("RAINBOW_SPEED", lambda v: is_int(v) and 1 <= v <= 50, "1 to 50"),
-    ("RAINBOW_ON_START", lambda v: isinstance(v, bool), "True or False"),
+    ("COLOR_MODES", lambda v: isinstance(v, tuple) and len(v) >= 1 and all(
+        isinstance(m, tuple) and len(m) == 2 and isinstance(m[0], str)
+        and (m[1] is None or is_color(m[1])) for m in v),
+     "a tuple of (name, color) pairs; color None means rainbow"),
+    ("START_MODE", lambda v: is_int(v) and 0 <= v < len(getattr(config, "COLOR_MODES", ())),
+     "a mode number, 0 to one less than the number of COLOR_MODES"),
 )
 
 for name, test, should_be in REQUIRED:
@@ -99,6 +104,10 @@ for name in ("DIGIT_COLOR", "COLON_COLOR"):
     if is_color(color) and sum(color) > 150:
         print("  NOTE: {} is bright -- all 74 pixels on may draw more than "
               "USB can supply".format(name))
+for mode_name, color in getattr(config, "COLOR_MODES", ()):
+    if is_color(color) and sum(color) > 150:
+        print("  NOTE: the {} color mode is bright -- keep each number under "
+              "about 50 on USB power".format(mode_name))
 if is_int(getattr(config, "RAINBOW_LEVEL", None)) and config.RAINBOW_LEVEL > 80:
     print("  NOTE: RAINBOW_LEVEL is bright -- keep it under about 60 on USB power")
 
