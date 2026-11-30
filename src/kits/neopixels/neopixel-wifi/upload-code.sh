@@ -7,6 +7,9 @@
 #   2. secrets.py             your WiFi name and password, if you made one
 #   3. everything else        ext_rtc.py, digits.py, wifi_time.py and the labs
 #
+# Files named computer-*.py (such as computer-wifi-scan-monitor.py) are
+# NOT uploaded: they run on your computer, not on the Pico.
+#
 # secrets.py is in .gitignore, so it only exists if you created it from
 # secrets-template.py. The template itself is never uploaded.
 #
@@ -83,6 +86,8 @@ shopt -s nullglob
 for f in *.py; do
     case "$f" in
         config.py|secrets.py|secrets-template.py) continue ;;
+        # computer-*.py programs run on your computer, not on the Pico.
+        computer-*.py) continue ;;
     esac
     upload "$f" ":$f"
 done

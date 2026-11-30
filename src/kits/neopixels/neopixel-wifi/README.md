@@ -44,6 +44,17 @@ power outages.
 | 16-wifi-scan-monitor.py | Scans every 10 s for 5 minutes to see whether your network (or every network) drops out |
 | 20-main-template.py | The full clock: RTC at start-up, internet sync, nightly re-sync; Button 1 toggles rainbow mode |
 
+## Runs on your computer
+
+`computer-wifi-scan-monitor.py` is the Mac version of lab 16. It is never
+uploaded to the Pico (upload-code.sh skips every `computer-*.py` file). Run
+it at the same time as lab 16 to see whether the Mac misses networks at the
+same moments the Pico does:
+
+```
+python3 computer-wifi-scan-monitor.py --minutes 5
+```
+
 ## Modules
 
 - `ext_rtc.py` -- reads and sets the external RTC (BCD registers, DS3231 temperature)

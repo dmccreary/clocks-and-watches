@@ -16,11 +16,16 @@
 # -66 dBm): green for strong, yellow for good or medium, red for poor. All
 # digits red means the scan didn't hear your network at all.
 #
+# Run computer-wifi-scan-monitor.py on your computer at the same time:
+# both print the time of day on every line, so you can see whether the Mac
+# missed networks at the same moments the Pico did. (The Pico's clock is
+# right when Thonny is connected -- Thonny sets it.)
+#
 # To stop early, click in the Thonny shell and press Ctrl+C -- the summary
 # still prints. (The Stop button may restart the Pico before it can.)
 
 NAME = "16-wifi-scan-monitor.py"
-VERSION = "1.0"
+VERSION = "1.1"
 print("{} v{}".format(NAME, VERSION))
 
 import time
@@ -83,16 +88,16 @@ print("Watching for '{}': a scan every {} s for {} minutes.".format(
 print("Scan 1 starts the moment the radio is switched on -- if only scan 1")
 print("comes up short, the radio just needed a moment to wake up.")
 print()
-print(" scan   time    nets  {:<26}  ch  same-ch".format(ssid))
-print("-----  -------  ----  {:<26}  --  -------".format("-" * 26))
+print(" scan  clock     nets  {:<26}  ch  same-ch".format(ssid))
+print("----- --------  ----  {:<26}  --  -------".format("-" * 26))
 
-start = time.ticks_ms()
 total_scans = DURATION_MIN * 60 // SCAN_EVERY_S
 try:
     for number in range(1, total_scans + 1):
         scan_started = time.ticks_ms()
         results = wlan.scan()
-        elapsed_s = time.ticks_diff(time.ticks_ms(), start) // 1000
+        now = time.localtime()
+        clock = "{:02d}:{:02d}:{:02d}".format(now[3], now[4], now[5])
 
         for net in results:
             info = heard.get(net[1])
@@ -116,15 +121,13 @@ try:
             my_channels.append(channel)
             status = "{:>4} dBm {} {:<12}".format(rssi, wifi_time.signal_bars(rssi),
                                                   code.replace("-signal", ""))
-            print("{:>5}  {:>2}:{:02d}    {:>4}  {:<26}  {:>2}  {:>7}".format(
-                number, elapsed_s // 60, elapsed_s % 60, len(results), status,
-                channel, same_channel))
+            print("{:>5} {}  {:>4}  {:<26}  {:>2}  {:>7}".format(
+                number, clock, len(results), status, channel, same_channel))
             display.show_number(abs(rssi), SIGNAL_COLORS[code])
         else:
             rssi = channel = None
-            print("{:>5}  {:>2}:{:02d}    {:>4}  {:<26}  {:>2}  {:>7}".format(
-                number, elapsed_s // 60, elapsed_s % 60, len(results),
-                "MISSING", "--", "--"))
+            print("{:>5} {}  {:>4}  {:<26}  {:>2}  {:>7}".format(
+                number, clock, len(results), "MISSING", "--", "--"))
             show_missing()
         scans.append((number, len(results), rssi, channel))
 
