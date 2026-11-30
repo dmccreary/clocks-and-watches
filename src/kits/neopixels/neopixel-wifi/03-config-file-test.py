@@ -56,6 +56,7 @@ REQUIRED = (
     ("COLON_COLOR", is_color, "(red, green, blue), each 0-255"),
     ("RAINBOW_LEVEL", lambda v: is_int(v) and 1 <= v <= 255, "1 to 255"),
     ("RAINBOW_SPEED", lambda v: is_int(v) and 1 <= v <= 50, "1 to 50"),
+    ("RAINBOW_ON_START", lambda v: isinstance(v, bool), "True or False"),
 )
 
 for name, test, should_be in REQUIRED:

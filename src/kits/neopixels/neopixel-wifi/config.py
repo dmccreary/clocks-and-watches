@@ -45,6 +45,8 @@ DIGIT_COLOR = (10, 10, 10)  # dim white, the color of the original clock
 COLON_COLOR = (10, 10, 10)
 
 # Rainbow mode (Button 1 in the main clock): how bright the rainbow is
-# (0-255), and how fast it flows (steps around the color wheel per frame).
+# (0-255), and how fast it flows (steps around the color wheel per frame,
+# about 30 frames a second: 1 takes about 8 seconds to go all the way round).
 RAINBOW_LEVEL = 30
-RAINBOW_SPEED = 3
+RAINBOW_SPEED = 1
+RAINBOW_ON_START = True   # True: the clock starts in rainbow mode

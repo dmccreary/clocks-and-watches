@@ -27,13 +27,14 @@
 #
 # Press Button 1 (blue, on the back) to turn rainbow mode on or off: the
 # digits fill with a rainbow that flows along the strip. RAINBOW_LEVEL and
-# RAINBOW_SPEED in config.py set its brightness and speed.
+# RAINBOW_SPEED in config.py set its brightness and speed, and
+# RAINBOW_ON_START sets whether the clock starts in rainbow mode.
 #
 # This is a template: look for "ADD YOUR OWN" below for places to add
 # features, such as remote control over WiFi.
 
 NAME = "20-main-template.py"
-VERSION = "1.2"
+VERSION = "1.3"
 print("{} v{}".format(NAME, VERSION))
 
 import time
@@ -169,7 +170,7 @@ display.show_time(t[3], t[4])
 sync(startup=True)
 
 # ---- rainbow mode --------------------------------------------------------
-rainbow_mode = False
+rainbow_mode = config.RAINBOW_ON_START
 rainbow_offset = 0
 button_was_down = False
 
