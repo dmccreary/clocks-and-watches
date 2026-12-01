@@ -1,9 +1,9 @@
 ---
 title: Design Decision Matrix
 description: Weight criteria and score up to four clock designs in a decision matrix, see the weighted totals and the winner, and test how sensitive the choice is to each weight.
-image: /sims/design-decision-matrix/design-decision-matrix.png
-og:image: /sims/design-decision-matrix/design-decision-matrix.png
-twitter:image: /sims/design-decision-matrix/design-decision-matrix.png
+image: sims/design-decision-matrix/design-decision-matrix.png
+og:image: sims/design-decision-matrix/design-decision-matrix.png
+twitter:image: sims/design-decision-matrix/design-decision-matrix.png
 social:
    cards: false
 quality_score: 0

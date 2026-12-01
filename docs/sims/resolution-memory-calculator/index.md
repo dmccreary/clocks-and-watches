@@ -1,9 +1,9 @@
 ---
 title: Resolution and Memory Calculator
 description: Calculate the framebuffer size of five displays and a custom one, and judge whether each fits in the Pico's 264 KB of RAM.
-image: /sims/resolution-memory-calculator/resolution-memory-calculator.png
-og:image: /sims/resolution-memory-calculator/resolution-memory-calculator.png
-twitter:image: /sims/resolution-memory-calculator/resolution-memory-calculator.png
+image: sims/resolution-memory-calculator/resolution-memory-calculator.png
+og:image: sims/resolution-memory-calculator/resolution-memory-calculator.png
+twitter:image: sims/resolution-memory-calculator/resolution-memory-calculator.png
 social:
    cards: false
 quality_score: 0

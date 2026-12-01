@@ -1,9 +1,9 @@
 ---
 title: Font Pipeline
 description: Follow the steps from a TrueType font on your computer to large text on the OLED, and estimate how much memory a font module needs.
-image: /sims/font-pipeline/font-pipeline.png
-og:image: /sims/font-pipeline/font-pipeline.png
-twitter:image: /sims/font-pipeline/font-pipeline.png
+image: sims/font-pipeline/font-pipeline.png
+og:image: sims/font-pipeline/font-pipeline.png
+twitter:image: sims/font-pipeline/font-pipeline.png
 social:
    cards: false
 quality_score: 0

@@ -1,9 +1,9 @@
 ---
 title: NTP Sync Flow
 description: A Mermaid flowchart of a Pico W time sync, from reading secrets.py to waiting for the next sync, with clickable steps that show their MicroPython code and toggles that light up the WiFi and NTP retry paths.
-image: /sims/ntp-sync-flow/ntp-sync-flow.png
-og:image: /sims/ntp-sync-flow/ntp-sync-flow.png
-twitter:image: /sims/ntp-sync-flow/ntp-sync-flow.png
+image: sims/ntp-sync-flow/ntp-sync-flow.png
+og:image: sims/ntp-sync-flow/ntp-sync-flow.png
+twitter:image: sims/ntp-sync-flow/ntp-sync-flow.png
 social:
    cards: false
 quality_score: 100

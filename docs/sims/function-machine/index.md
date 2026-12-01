@@ -1,9 +1,9 @@
 ---
 title: Function Machine
 description: "Functions drawn as machines: argument tokens enter chutes named after the parameters and the return value comes out, including a write-your-own lambda."
-image: /sims/function-machine/function-machine.png
-og:image: /sims/function-machine/function-machine.png
-twitter:image: /sims/function-machine/function-machine.png
+image: sims/function-machine/function-machine.png
+og:image: sims/function-machine/function-machine.png
+twitter:image: sims/function-machine/function-machine.png
 social:
    cards: false
 quality_score: 100

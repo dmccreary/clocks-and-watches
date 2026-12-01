@@ -1,9 +1,9 @@
 ---
 title: RGB565 Color Mixer
 description: Mix a color with red, green, and blue sliders and see it packed into the 16-bit RGB565 format, with the 5-6-5 bit groups, the hex value, the color565() call, the detail lost, and the banding in a gradient.
-image: /sims/rgb565-color-mixer/rgb565-color-mixer.png
-og:image: /sims/rgb565-color-mixer/rgb565-color-mixer.png
-twitter:image: /sims/rgb565-color-mixer/rgb565-color-mixer.png
+image: sims/rgb565-color-mixer/rgb565-color-mixer.png
+og:image: sims/rgb565-color-mixer/rgb565-color-mixer.png
+twitter:image: sims/rgb565-color-mixer/rgb565-color-mixer.png
 social:
    cards: false
 quality_score: 100

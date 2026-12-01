@@ -1,9 +1,9 @@
 ---
 title: Resistor Color Code Decoder
 description: Click the bands of a large four-band resistor to change their colors and read its value, then quiz yourself by reading random resistors or setting the bands to match a value.
-image: /sims/resistor-color-decoder/resistor-color-decoder.png
-og:image: /sims/resistor-color-decoder/resistor-color-decoder.png
-twitter:image: /sims/resistor-color-decoder/resistor-color-decoder.png
+image: sims/resistor-color-decoder/resistor-color-decoder.png
+og:image: sims/resistor-color-decoder/resistor-color-decoder.png
+twitter:image: sims/resistor-color-decoder/resistor-color-decoder.png
 social:
    cards: false
 quality_score: 100

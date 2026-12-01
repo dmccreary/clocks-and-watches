@@ -1,9 +1,9 @@
 ---
 title: Clock Decomposition Explorer
 description: Explore a tree that breaks a digital clock into five sub-problems and thirteen small tasks, then pick a bug symptom and see which task is the most likely suspect.
-image: /sims/clock-decomposition-explorer/clock-decomposition-explorer.png
-og:image: /sims/clock-decomposition-explorer/clock-decomposition-explorer.png
-twitter:image: /sims/clock-decomposition-explorer/clock-decomposition-explorer.png
+image: sims/clock-decomposition-explorer/clock-decomposition-explorer.png
+og:image: sims/clock-decomposition-explorer/clock-decomposition-explorer.png
+twitter:image: sims/clock-decomposition-explorer/clock-decomposition-explorer.png
 social:
    cards: false
 quality_score: 100

@@ -452,6 +452,7 @@ nav:
 edit_uri: 'blob/main/docs'
 theme:
   name: material
+  variant: classic
   custom_dir: custom-theme
   icon:
     previous: fontawesome/solid/angle-left
@@ -478,10 +479,24 @@ plugins:
   - search
   - social
 
-# Lets a page's `image:` front matter replace the social plugin's
-# generated preview card (see plugins/social_override.py).
+# Scratch/staging files that aren't book content -- kept out of the
+# built site on both builders (not just a per-repo list, so new scratch
+# files added later are caught automatically).
+exclude_docs: |
+  **/TODO.md
+  **/TODO/**
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
+  # README.md here is for browsing the repo on GitHub (referenced from
+  # teacher-notes.md); index.md in the same directory is the real site
+  # page, so without this the two collide on one output path.
+  kits/big-round-speaker-clock/README.md
+
+# MkDocs-only guard that warns when this book is previewed with
+# `mkdocs serve` instead of `zensical serve` (see AGENTS.md). Zensical
+# does not run `hooks:` at all, so this is a no-op there.
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
 
 markdown_extensions:
   - admonition

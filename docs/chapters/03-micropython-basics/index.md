@@ -1,6 +1,6 @@
 ---
-title: MicroPython Basics: Variables and Data Types
-description: MicroPython basics in Thonny: variables, numbers, strings, lists, tuples, dictionaries, f-strings, and print debugging.
+title: "MicroPython Basics: Variables and Data Types"
+description: "MicroPython basics in Thonny: variables, numbers, strings, lists, tuples, dictionaries, f-strings, and print debugging."
 generated_by: claude skill chapter-content-generator
 date: 2026-09-28 14:29:37
 version: 1.10

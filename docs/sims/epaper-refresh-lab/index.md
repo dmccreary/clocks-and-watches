@@ -1,9 +1,9 @@
 ---
 title: E-Paper Refresh Lab
 description: Compare always-full, always-partial and mixed refresh schedules on an e-paper clock, and watch the trade-off between refresh time, screen flashes and ghosting.
-image: /sims/epaper-refresh-lab/epaper-refresh-lab.png
-og:image: /sims/epaper-refresh-lab/epaper-refresh-lab.png
-twitter:image: /sims/epaper-refresh-lab/epaper-refresh-lab.png
+image: sims/epaper-refresh-lab/epaper-refresh-lab.png
+og:image: sims/epaper-refresh-lab/epaper-refresh-lab.png
+twitter:image: sims/epaper-refresh-lab/epaper-refresh-lab.png
 social:
    cards: false
 quality_score: 0

@@ -1,5 +1,5 @@
 ---
-title: The Pico Platform: Pins, Files, and Firmware
+title: "The Pico Platform: Pins, Files, and Firmware"
 description: GPIO pins, pull-up resistors, flash, files, firmware, boot files, and workflow on the Raspberry Pi Pico.
 generated_by: claude skill chapter-content-generator
 date: 2026-09-28 14:32:03

@@ -1,9 +1,9 @@
 ---
 title: Polar to Screen Converter
 description: Convert a radius and a clockwise clock angle into pixel coordinates on a 240 by 240 screen, and practice predicting x and y.
-image: /sims/polar-to-screen/polar-to-screen.png
-og:image: /sims/polar-to-screen/polar-to-screen.png
-twitter:image: /sims/polar-to-screen/polar-to-screen.png
+image: sims/polar-to-screen/polar-to-screen.png
+og:image: sims/polar-to-screen/polar-to-screen.png
+twitter:image: sims/polar-to-screen/polar-to-screen.png
 social:
    cards: false
 quality_score: 0

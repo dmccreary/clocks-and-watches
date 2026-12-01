@@ -1,9 +1,9 @@
 ---
 title: Pull-Up Button Lab
 description: "A GP14 button circuit with the internal pull-up resistor: toggle the button and the pull-up to see the pin voltage, value() and a floating input."
-image: /sims/pull-up-button-lab/pull-up-button-lab.png
-og:image: /sims/pull-up-button-lab/pull-up-button-lab.png
-twitter:image: /sims/pull-up-button-lab/pull-up-button-lab.png
+image: sims/pull-up-button-lab/pull-up-button-lab.png
+og:image: sims/pull-up-button-lab/pull-up-button-lab.png
+twitter:image: sims/pull-up-button-lab/pull-up-button-lab.png
 social:
    cards: false
 quality_score: 100

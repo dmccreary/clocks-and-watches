@@ -1,9 +1,9 @@
 ---
 title: Unit Circle Explorer
 description: See sine and cosine as the vertical and horizontal parts of a point on a circle of radius 1, with matching bars and graphs.
-image: /sims/unit-circle-explorer/unit-circle-explorer.png
-og:image: /sims/unit-circle-explorer/unit-circle-explorer.png
-twitter:image: /sims/unit-circle-explorer/unit-circle-explorer.png
+image: sims/unit-circle-explorer/unit-circle-explorer.png
+og:image: sims/unit-circle-explorer/unit-circle-explorer.png
+twitter:image: sims/unit-circle-explorer/unit-circle-explorer.png
 social:
    cards: false
 quality_score: 0

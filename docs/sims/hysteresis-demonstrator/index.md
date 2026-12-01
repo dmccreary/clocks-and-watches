@@ -1,9 +1,9 @@
 ---
 title: Hysteresis Demonstrator
 description: Compare a single threshold with a two-threshold dead zone on a noisy light reading, and count how often each output switches.
-image: /sims/hysteresis-demonstrator/hysteresis-demonstrator.png
-og:image: /sims/hysteresis-demonstrator/hysteresis-demonstrator.png
-twitter:image: /sims/hysteresis-demonstrator/hysteresis-demonstrator.png
+image: sims/hysteresis-demonstrator/hysteresis-demonstrator.png
+og:image: sims/hysteresis-demonstrator/hysteresis-demonstrator.png
+twitter:image: sims/hysteresis-demonstrator/hysteresis-demonstrator.png
 social:
    cards: false
 quality_score: 0

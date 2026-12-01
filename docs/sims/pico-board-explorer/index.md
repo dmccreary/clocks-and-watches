@@ -1,9 +1,9 @@
 ---
 title: Pico Board Explorer
 description: Hover and click the main parts of a Raspberry Pi Pico W drawing to learn what each one does, then take a quiz that hides the labels and tracks the parts you missed.
-image: /sims/pico-board-explorer/pico-board-explorer.png
-og:image: /sims/pico-board-explorer/pico-board-explorer.png
-twitter:image: /sims/pico-board-explorer/pico-board-explorer.png
+image: sims/pico-board-explorer/pico-board-explorer.png
+og:image: sims/pico-board-explorer/pico-board-explorer.png
+twitter:image: sims/pico-board-explorer/pico-board-explorer.png
 social:
    cards: false
 quality_score: 100

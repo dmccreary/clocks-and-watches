@@ -1,9 +1,9 @@
 ---
 title: Clock Mode State Machine
 description: "A three-state clock (RUN, SET_HOUR, SET_MINUTE) driven by Mode and Cycle buttons, with a mock display, clickable state descriptions and a predict-the-next-state mode."
-image: /sims/clock-mode-state-machine/clock-mode-state-machine.png
-og:image: /sims/clock-mode-state-machine/clock-mode-state-machine.png
-twitter:image: /sims/clock-mode-state-machine/clock-mode-state-machine.png
+image: sims/clock-mode-state-machine/clock-mode-state-machine.png
+og:image: sims/clock-mode-state-machine/clock-mode-state-machine.png
+twitter:image: sims/clock-mode-state-machine/clock-mode-state-machine.png
 social:
    cards: false
 quality_score: 100

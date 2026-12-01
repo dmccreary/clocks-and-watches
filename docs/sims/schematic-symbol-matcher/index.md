@@ -1,9 +1,9 @@
 ---
 title: Schematic Symbol Matcher
 description: Click the hidden symbols in an LED circuit schematic to reveal each part, match drawings of real parts to their symbols, and trace the current from pin GP15 to ground.
-image: /sims/schematic-symbol-matcher/schematic-symbol-matcher.png
-og:image: /sims/schematic-symbol-matcher/schematic-symbol-matcher.png
-twitter:image: /sims/schematic-symbol-matcher/schematic-symbol-matcher.png
+image: sims/schematic-symbol-matcher/schematic-symbol-matcher.png
+og:image: sims/schematic-symbol-matcher/schematic-symbol-matcher.png
+twitter:image: sims/schematic-symbol-matcher/schematic-symbol-matcher.png
 social:
    cards: false
 quality_score: 100

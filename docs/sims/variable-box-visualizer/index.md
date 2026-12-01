@@ -1,9 +1,9 @@
 ---
 title: Variable Box Visualizer
 description: "Step through short Python programs one assignment at a time and predict each variable's new value before the line runs."
-image: /sims/variable-box-visualizer/variable-box-visualizer.png
-og:image: /sims/variable-box-visualizer/variable-box-visualizer.png
-twitter:image: /sims/variable-box-visualizer/variable-box-visualizer.png
+image: sims/variable-box-visualizer/variable-box-visualizer.png
+og:image: sims/variable-box-visualizer/variable-box-visualizer.png
+twitter:image: sims/variable-box-visualizer/variable-box-visualizer.png
 social:
    cards: false
 quality_score: 100

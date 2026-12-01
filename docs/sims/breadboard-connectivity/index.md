@@ -1,9 +1,9 @@
 ---
 title: Breadboard Connectivity Explorer
 description: Hover over any hole of a half-size breadboard to light up every hole it is connected to, add jumper wires, peek at the hidden metal strips with X-ray view, and test yourself in Challenge mode.
-image: /sims/breadboard-connectivity/breadboard-connectivity.png
-og:image: /sims/breadboard-connectivity/breadboard-connectivity.png
-twitter:image: /sims/breadboard-connectivity/breadboard-connectivity.png
+image: sims/breadboard-connectivity/breadboard-connectivity.png
+og:image: sims/breadboard-connectivity/breadboard-connectivity.png
+twitter:image: sims/breadboard-connectivity/breadboard-connectivity.png
 social:
    cards: false
 quality_score: 100

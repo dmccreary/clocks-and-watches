@@ -1,9 +1,9 @@
 ---
 title: Alarm State Machine
 description: Press alarm events and watch an alarm clock's state machine move between IDLE, ARMED, RINGING and SNOOZED while a small clock model and the alarm_on, ringing and fired variables update.
-image: /sims/alarm-state-machine/alarm-state-machine.png
-og:image: /sims/alarm-state-machine/alarm-state-machine.png
-twitter:image: /sims/alarm-state-machine/alarm-state-machine.png
+image: sims/alarm-state-machine/alarm-state-machine.png
+og:image: sims/alarm-state-machine/alarm-state-machine.png
+twitter:image: sims/alarm-state-machine/alarm-state-machine.png
 social:
    cards: false
 quality_score: 0

@@ -1,9 +1,11 @@
 ---
 title: Knob Clock Kit
 description: Build and program a desk clock with a color screen and a knob, using a Raspberry Pi Pico 2 W. It sets its own time from the internet, shows the weather, and works as a stopwatch and a timer. 17 step-by-step labs for people new to Python.
-image: /kits/rect-tft-display/img/social-card.jpg
-og:image: /kits/rect-tft-display/img/social-card.jpg
-twitter:image: /kits/rect-tft-display/img/social-card.jpg
+image: kits/rect-tft-display/img/social-card.jpg
+og:image: kits/rect-tft-display/img/social-card.jpg
+twitter:image: kits/rect-tft-display/img/social-card.jpg
+social:
+    cards: false
 ---
 
 # Knob Clock Kit

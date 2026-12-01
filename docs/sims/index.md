@@ -1,10 +1,12 @@
 ---
 title: "List of MicroSims for Clocks and Watches with AI"
 description: "A list of all the MicroSims used in the Clocks and Watches with AI course"
-image: /sims/index-screen-image.png
-og:image: /sims/index-screen-image.png
+image: sims/index-screen-image.png
+og:image: sims/index-screen-image.png
 hide:
     toc
+social:
+    cards: false
 ---
 
 # List of MicroSims for Clocks and Watches with AI

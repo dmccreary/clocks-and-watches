@@ -1,9 +1,9 @@
 ---
 title: Quadrature Encoder Simulator
 description: "Turn a rotary encoder knob one step at a time and watch the A and B signals, with each falling edge of A marked by the value of B that sets the direction."
-image: /sims/quadrature-encoder-sim/quadrature-encoder-sim.png
-og:image: /sims/quadrature-encoder-sim/quadrature-encoder-sim.png
-twitter:image: /sims/quadrature-encoder-sim/quadrature-encoder-sim.png
+image: sims/quadrature-encoder-sim/quadrature-encoder-sim.png
+og:image: sims/quadrature-encoder-sim/quadrature-encoder-sim.png
+twitter:image: sims/quadrature-encoder-sim/quadrature-encoder-sim.png
 social:
    cards: false
 quality_score: 100

@@ -1,9 +1,9 @@
 ---
 title: Clock Architecture Explorer
 description: A block diagram of the five parts every clock needs (power supply, microcontroller, time source, display, and input) that relabels each block with real parts for three different clocks.
-image: /sims/clock-architecture-explorer/clock-architecture-explorer.png
-og:image: /sims/clock-architecture-explorer/clock-architecture-explorer.png
-twitter:image: /sims/clock-architecture-explorer/clock-architecture-explorer.png
+image: sims/clock-architecture-explorer/clock-architecture-explorer.png
+og:image: sims/clock-architecture-explorer/clock-architecture-explorer.png
+twitter:image: sims/clock-architecture-explorer/clock-architecture-explorer.png
 social:
    cards: false
 quality_score: 100

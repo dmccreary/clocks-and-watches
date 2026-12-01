@@ -1,9 +1,9 @@
 ---
 title: Data Type Sorter
 description: "Drag Python value cards such as 3.0, \"42\" and (2026, 9, 28) into bins for int, float, str, bool, list and tuple, with hints for wrong answers."
-image: /sims/data-type-sorter/data-type-sorter.png
-og:image: /sims/data-type-sorter/data-type-sorter.png
-twitter:image: /sims/data-type-sorter/data-type-sorter.png
+image: sims/data-type-sorter/data-type-sorter.png
+og:image: sims/data-type-sorter/data-type-sorter.png
+twitter:image: sims/data-type-sorter/data-type-sorter.png
 social:
    cards: false
 quality_score: 100

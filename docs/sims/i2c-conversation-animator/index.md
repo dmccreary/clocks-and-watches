@@ -1,9 +1,9 @@
 ---
 title: I2C Conversation Animator
 description: Step through one I2C write transaction - START, address and write bit, ACK, data byte, ACK, STOP - and see the SDA and SCL waveforms for each part.
-image: /sims/i2c-conversation-animator/i2c-conversation-animator.png
-og:image: /sims/i2c-conversation-animator/i2c-conversation-animator.png
-twitter:image: /sims/i2c-conversation-animator/i2c-conversation-animator.png
+image: sims/i2c-conversation-animator/i2c-conversation-animator.png
+og:image: sims/i2c-conversation-animator/i2c-conversation-animator.png
+twitter:image: sims/i2c-conversation-animator/i2c-conversation-animator.png
 social:
    cards: false
 quality_score: 0

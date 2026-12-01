@@ -1,9 +1,9 @@
 ---
 title: Bounding Box and Partial Update
 description: Compare a full redraw with a partial update on an OLED clock by counting the pixels each one redraws when the seconds change.
-image: /sims/bounding-box-partial-update/bounding-box-partial-update.png
-og:image: /sims/bounding-box-partial-update/bounding-box-partial-update.png
-twitter:image: /sims/bounding-box-partial-update/bounding-box-partial-update.png
+image: sims/bounding-box-partial-update/bounding-box-partial-update.png
+og:image: sims/bounding-box-partial-update/bounding-box-partial-update.png
+twitter:image: sims/bounding-box-partial-update/bounding-box-partial-update.png
 social:
    cards: false
 quality_score: 0

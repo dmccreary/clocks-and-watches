@@ -1,9 +1,9 @@
 ---
 title: Analog Watch Face Builder
 description: Design an analog face for a 360 by 360 round display by choosing tick, numeral, and hand radii and a color palette, then use Erase mode to see which pixels an erased second hand destroys and which repairs the layout needs.
-image: /sims/analog-watch-face-builder/analog-watch-face-builder.png
-og:image: /sims/analog-watch-face-builder/analog-watch-face-builder.png
-twitter:image: /sims/analog-watch-face-builder/analog-watch-face-builder.png
+image: sims/analog-watch-face-builder/analog-watch-face-builder.png
+og:image: sims/analog-watch-face-builder/analog-watch-face-builder.png
+twitter:image: sims/analog-watch-face-builder/analog-watch-face-builder.png
 social:
    cards: false
 quality_score: 100

@@ -1,9 +1,11 @@
 ---
 title: Chrono Smart Clock Kit
 description: Build and program a round-screen smart clock with a Raspberry Pi Pico W. It sets its own time from the internet, shows the weather, and works as a stopwatch and a timer. 13 labs, under $20 in parts, no soldering.
-image: /kits/sw-gc9b72/img/social-card.jpg
-og:image: /kits/sw-gc9b72/img/social-card.jpg
-twitter:image: /kits/sw-gc9b72/img/social-card.jpg
+image: kits/sw-gc9b72/img/social-card.jpg
+og:image: kits/sw-gc9b72/img/social-card.jpg
+twitter:image: kits/sw-gc9b72/img/social-card.jpg
+social:
+    cards: false
 ---
 
 # Chrono Smart Clock Kit

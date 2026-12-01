@@ -1,6 +1,6 @@
 ---
 title: Electronics Fundamentals and Breadboard Wiring
-description: The electronics behind every clock: voltage, current, Ohm's Law, LEDs, resistors, breadboards, and safe wiring.
+description: "The electronics behind every clock: voltage, current, Ohm's Law, LEDs, resistors, breadboards, and safe wiring."
 generated_by: claude skill chapter-content-generator
 date: 2026-09-28 14:28:05
 version: 1.10

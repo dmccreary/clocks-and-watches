@@ -1,9 +1,9 @@
 ---
 title: HSV Color Wheel
 description: Explore hue, saturation, and value on a color wheel with a draggable marker, see the RGB values from the same integer hsv_to_rgb function used on the Pico, and watch a 12-pixel virtual NeoPixel ring show and rotate the rainbow.
-image: /sims/hsv-color-wheel/hsv-color-wheel.png
-og:image: /sims/hsv-color-wheel/hsv-color-wheel.png
-twitter:image: /sims/hsv-color-wheel/hsv-color-wheel.png
+image: sims/hsv-color-wheel/hsv-color-wheel.png
+og:image: sims/hsv-color-wheel/hsv-color-wheel.png
+twitter:image: sims/hsv-color-wheel/hsv-color-wheel.png
 social:
    cards: false
 quality_score: 100

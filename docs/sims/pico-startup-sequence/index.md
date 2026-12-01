@@ -1,9 +1,9 @@
 ---
 title: Pico Startup Sequence
 description: "A clickable flowchart of what the Pico does from power-on to a running clock, with a toggle that shows how the path changes when main.py is missing."
-image: /sims/pico-startup-sequence/pico-startup-sequence.png
-og:image: /sims/pico-startup-sequence/pico-startup-sequence.png
-twitter:image: /sims/pico-startup-sequence/pico-startup-sequence.png
+image: sims/pico-startup-sequence/pico-startup-sequence.png
+og:image: sims/pico-startup-sequence/pico-startup-sequence.png
+twitter:image: sims/pico-startup-sequence/pico-startup-sequence.png
 social:
    cards: false
 quality_score: 100

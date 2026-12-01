@@ -1,9 +1,9 @@
 ---
 title: Battery Life Calculator
 description: Choose a clock's parts, backlight brightness, sleep time and battery, then compare the estimated runtime before and after your design changes.
-image: /sims/battery-life-calculator/battery-life-calculator.png
-og:image: /sims/battery-life-calculator/battery-life-calculator.png
-twitter:image: /sims/battery-life-calculator/battery-life-calculator.png
+image: sims/battery-life-calculator/battery-life-calculator.png
+og:image: sims/battery-life-calculator/battery-life-calculator.png
+twitter:image: sims/battery-life-calculator/battery-life-calculator.png
 social:
    cards: false
 quality_score: 0

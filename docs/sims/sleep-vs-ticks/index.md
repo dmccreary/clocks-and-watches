@@ -1,9 +1,9 @@
 ---
 title: Sleep vs Ticks Timeline
 description: "Two timelines compare a blocking sleep(1) loop with a non-blocking ticks_diff() loop and measure how long each takes to notice a button press."
-image: /sims/sleep-vs-ticks/sleep-vs-ticks.png
-og:image: /sims/sleep-vs-ticks/sleep-vs-ticks.png
-twitter:image: /sims/sleep-vs-ticks/sleep-vs-ticks.png
+image: sims/sleep-vs-ticks/sleep-vs-ticks.png
+og:image: sims/sleep-vs-ticks/sleep-vs-ticks.png
+twitter:image: sims/sleep-vs-ticks/sleep-vs-ticks.png
 social:
    cards: false
 quality_score: 100

@@ -1,9 +1,9 @@
 ---
 title: BCD Converter
 description: Compare ordinary binary with BCD for the numbers 0 to 59, decode raw RTC register bytes, see the read-as-integer mistake, and practice encoding numbers as BCD bytes.
-image: /sims/bcd-converter/bcd-converter.png
-og:image: /sims/bcd-converter/bcd-converter.png
-twitter:image: /sims/bcd-converter/bcd-converter.png
+image: sims/bcd-converter/bcd-converter.png
+og:image: sims/bcd-converter/bcd-converter.png
+twitter:image: sims/bcd-converter/bcd-converter.png
 social:
    cards: false
 quality_score: 100

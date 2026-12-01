@@ -1,9 +1,9 @@
 ---
 title: Crystal Divider MicroSim
 description: Watch a 32,768 Hz quartz crystal get divided by two fifteen times into a 1 Hz tick, then see how a parts-per-million error makes a clock drift each day.
-image: /sims/crystal-divider/crystal-divider.png
-og:image: /sims/crystal-divider/crystal-divider.png
-twitter:image: /sims/crystal-divider/crystal-divider.png
+image: sims/crystal-divider/crystal-divider.png
+og:image: sims/crystal-divider/crystal-divider.png
+twitter:image: sims/crystal-divider/crystal-divider.png
 social:
    cards: false
 quality_score: 100

@@ -1,9 +1,9 @@
 ---
 title: Troubleshooting Decision Tree
-description: Walk a clickable troubleshooting tree for Pico clocks: pick a symptom, answer yes or no questions, and reach a likely cause, the test to run and the chapter to review.
-image: /sims/troubleshooting-decision-tree/troubleshooting-decision-tree.png
-og:image: /sims/troubleshooting-decision-tree/troubleshooting-decision-tree.png
-twitter:image: /sims/troubleshooting-decision-tree/troubleshooting-decision-tree.png
+description: "Walk a clickable troubleshooting tree for Pico clocks: pick a symptom, answer yes or no questions, and reach a likely cause, the test to run and the chapter to review."
+image: sims/troubleshooting-decision-tree/troubleshooting-decision-tree.png
+og:image: sims/troubleshooting-decision-tree/troubleshooting-decision-tree.png
+twitter:image: sims/troubleshooting-decision-tree/troubleshooting-decision-tree.png
 social:
    cards: false
 quality_score: 0

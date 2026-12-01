@@ -1,9 +1,9 @@
 ---
 title: Thonny Window Tour
 description: "A clickable mockup of the Thonny IDE with numbered hotspots for the interpreter selector, editor, Run and Stop buttons, Shell, and the two Files panes, plus a quiz mode."
-image: /sims/thonny-window-tour/thonny-window-tour.png
-og:image: /sims/thonny-window-tour/thonny-window-tour.png
-twitter:image: /sims/thonny-window-tour/thonny-window-tour.png
+image: sims/thonny-window-tour/thonny-window-tour.png
+og:image: sims/thonny-window-tour/thonny-window-tour.png
+twitter:image: sims/thonny-window-tour/thonny-window-tour.png
 social:
    cards: false
 quality_score: 100

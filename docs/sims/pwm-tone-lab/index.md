@@ -1,9 +1,9 @@
 ---
 title: PWM Tone Lab
 description: Change the frequency and duty cycle of a PWM square wave, see it on an oscilloscope and a piano keyboard, and hear it through the browser.
-image: /sims/pwm-tone-lab/pwm-tone-lab.png
-og:image: /sims/pwm-tone-lab/pwm-tone-lab.png
-twitter:image: /sims/pwm-tone-lab/pwm-tone-lab.png
+image: sims/pwm-tone-lab/pwm-tone-lab.png
+og:image: sims/pwm-tone-lab/pwm-tone-lab.png
+twitter:image: sims/pwm-tone-lab/pwm-tone-lab.png
 social:
    cards: false
 quality_score: 0

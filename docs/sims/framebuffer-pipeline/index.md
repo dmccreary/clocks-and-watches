@@ -1,9 +1,9 @@
 ---
 title: Framebuffer Pipeline
 description: Follow the path from a drawing call to lit pixels on an OLED, and compare the state before and after show().
-image: /sims/framebuffer-pipeline/framebuffer-pipeline.png
-og:image: /sims/framebuffer-pipeline/framebuffer-pipeline.png
-twitter:image: /sims/framebuffer-pipeline/framebuffer-pipeline.png
+image: sims/framebuffer-pipeline/framebuffer-pipeline.png
+og:image: sims/framebuffer-pipeline/framebuffer-pipeline.png
+twitter:image: sims/framebuffer-pipeline/framebuffer-pipeline.png
 social:
    cards: false
 quality_score: 0

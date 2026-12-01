@@ -1,9 +1,9 @@
 ---
 title: Voltage Divider Lab
 description: Adjust the input voltage and two resistors of a voltage divider, watch a bar-graph voltmeter show the output, and judge whether it is safe for a 3.3 V Pico pin.
-image: /sims/voltage-divider-lab/voltage-divider-lab.png
-og:image: /sims/voltage-divider-lab/voltage-divider-lab.png
-twitter:image: /sims/voltage-divider-lab/voltage-divider-lab.png
+image: sims/voltage-divider-lab/voltage-divider-lab.png
+og:image: sims/voltage-divider-lab/voltage-divider-lab.png
+twitter:image: sims/voltage-divider-lab/voltage-divider-lab.png
 social:
    cards: false
 quality_score: 100

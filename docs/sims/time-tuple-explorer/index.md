@@ -1,9 +1,9 @@
 ---
 title: Time Tuple Explorer
 description: "The eight fields of time.localtime() as labeled boxes filled from your clock: click for an index, drag for a slice like now[3:6], or quiz yourself on the field order."
-image: /sims/time-tuple-explorer/time-tuple-explorer.png
-og:image: /sims/time-tuple-explorer/time-tuple-explorer.png
-twitter:image: /sims/time-tuple-explorer/time-tuple-explorer.png
+image: sims/time-tuple-explorer/time-tuple-explorer.png
+og:image: sims/time-tuple-explorer/time-tuple-explorer.png
+twitter:image: sims/time-tuple-explorer/time-tuple-explorer.png
 social:
    cards: false
 quality_score: 100

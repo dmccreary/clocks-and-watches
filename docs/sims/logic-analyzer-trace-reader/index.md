@@ -1,9 +1,9 @@
 ---
 title: Logic Analyzer Trace Reader
 description: Read captured I2C and button waveforms on a logic analyzer, click each part to decode it, and diagnose a missing acknowledgment, weak pull-ups or contact bounce.
-image: /sims/logic-analyzer-trace-reader/logic-analyzer-trace-reader.png
-og:image: /sims/logic-analyzer-trace-reader/logic-analyzer-trace-reader.png
-twitter:image: /sims/logic-analyzer-trace-reader/logic-analyzer-trace-reader.png
+image: sims/logic-analyzer-trace-reader/logic-analyzer-trace-reader.png
+og:image: sims/logic-analyzer-trace-reader/logic-analyzer-trace-reader.png
+twitter:image: sims/logic-analyzer-trace-reader/logic-analyzer-trace-reader.png
 social:
    cards: false
 quality_score: 0

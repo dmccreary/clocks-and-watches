@@ -1,9 +1,9 @@
 ---
-title: Ohm's Law Explorer
-description: Change the voltage and resistance of a simple loop circuit to see Ohm's Law at work: live current and power readouts, moving dots that speed up with current, and a quiz that asks you to calculate the current.
-image: /sims/ohms-law-explorer/ohms-law-explorer.png
-og:image: /sims/ohms-law-explorer/ohms-law-explorer.png
-twitter:image: /sims/ohms-law-explorer/ohms-law-explorer.png
+title: "Ohm's Law Explorer"
+description: "Change the voltage and resistance of a simple loop circuit to see Ohm's Law at work: live current and power readouts, moving dots that speed up with current, and a quiz that asks you to calculate the current."
+image: sims/ohms-law-explorer/ohms-law-explorer.png
+og:image: sims/ohms-law-explorer/ohms-law-explorer.png
+twitter:image: sims/ohms-law-explorer/ohms-law-explorer.png
 social:
    cards: false
 quality_score: 100

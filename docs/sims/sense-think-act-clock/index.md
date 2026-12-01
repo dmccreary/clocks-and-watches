@@ -1,9 +1,9 @@
 ---
 title: Sense-Think-Act Clock Sorter
 description: Drag eight clock parts into Sensors, Microcontroller, and Actuators columns, get a hint for every wrong drop, then step one signal through the sense-think-act loop.
-image: /sims/sense-think-act-clock/sense-think-act-clock.png
-og:image: /sims/sense-think-act-clock/sense-think-act-clock.png
-twitter:image: /sims/sense-think-act-clock/sense-think-act-clock.png
+image: sims/sense-think-act-clock/sense-think-act-clock.png
+og:image: sims/sense-think-act-clock/sense-think-act-clock.png
+twitter:image: sims/sense-think-act-clock/sense-think-act-clock.png
 social:
    cards: false
 quality_score: 100

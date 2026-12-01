@@ -1,9 +1,9 @@
 ---
 title: Pixel Grid Sketchpad
 description: Draw on a 128 by 64 OLED pixel grid and see which of the 1,024 framebuffer bytes and which bit stores each pixel.
-image: /sims/pixel-grid-sketchpad/pixel-grid-sketchpad.png
-og:image: /sims/pixel-grid-sketchpad/pixel-grid-sketchpad.png
-twitter:image: /sims/pixel-grid-sketchpad/pixel-grid-sketchpad.png
+image: sims/pixel-grid-sketchpad/pixel-grid-sketchpad.png
+og:image: sims/pixel-grid-sketchpad/pixel-grid-sketchpad.png
+twitter:image: sims/pixel-grid-sketchpad/pixel-grid-sketchpad.png
 social:
    cards: false
 quality_score: 0

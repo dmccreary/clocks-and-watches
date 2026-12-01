@@ -1,6 +1,6 @@
 ---
 title: Color Displays and Smartwatch Faces
-description: Color TFT and round smartwatch displays: RGB565, palettes, ILI9341, ST7735, GC9A01, GC9B72, and analog and digital watch faces.
+description: "Color TFT and round smartwatch displays: RGB565, palettes, ILI9341, ST7735, GC9A01, GC9B72, and analog and digital watch faces."
 generated_by: claude skill chapter-content-generator
 date: 2026-09-28 14:45:59
 version: 1.10

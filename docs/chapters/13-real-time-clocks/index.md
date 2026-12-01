@@ -1,6 +1,6 @@
 ---
 title: Real-Time Clocks and the DS3231
-description: The DS3231 real-time clock: I2C wiring, BCD registers, battery backup, temperature compensation, and clock accuracy.
+description: "The DS3231 real-time clock: I2C wiring, BCD registers, battery backup, temperature compensation, and clock accuracy."
 generated_by: claude skill chapter-content-generator
 date: 2026-09-28 14:42:30
 version: 1.10

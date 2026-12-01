@@ -1,8 +1,10 @@
 ---
 title: Mondaine Swiss Railway Clock
 description: Explore a Swiss railway watch face and its sweep, hold, and minute-step sequence.
-image: /sims/mondaine-railway-clock/mondaine-railway-clock.png
-og:image: /sims/mondaine-railway-clock/mondaine-railway-clock.png
+image: sims/mondaine-railway-clock/mondaine-railway-clock.png
+og:image: sims/mondaine-railway-clock/mondaine-railway-clock.png
+social:
+    cards: false
 ---
 # Mondaine Swiss Railway Clock
 

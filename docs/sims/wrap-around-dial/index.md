@@ -1,9 +1,9 @@
 ---
 title: Wrap-Around Dial
 description: "A clock-style dial for 12, 24 or 60 positions shows (x + step) % n step by step, including how Python wraps negative numbers."
-image: /sims/wrap-around-dial/wrap-around-dial.png
-og:image: /sims/wrap-around-dial/wrap-around-dial.png
-twitter:image: /sims/wrap-around-dial/wrap-around-dial.png
+image: sims/wrap-around-dial/wrap-around-dial.png
+og:image: sims/wrap-around-dial/wrap-around-dial.png
+twitter:image: sims/wrap-around-dial/wrap-around-dial.png
 social:
    cards: false
 quality_score: 100

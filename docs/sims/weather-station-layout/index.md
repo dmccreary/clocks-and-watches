@@ -1,9 +1,9 @@
 ---
 title: Weather Station Layout
 description: Design a 152 by 152 pixel e-paper weather display by dragging and resizing panels, choose each panel's update schedule, and simulate a day to count refreshes, WiFi connections and battery life.
-image: /sims/weather-station-layout/weather-station-layout.png
-og:image: /sims/weather-station-layout/weather-station-layout.png
-twitter:image: /sims/weather-station-layout/weather-station-layout.png
+image: sims/weather-station-layout/weather-station-layout.png
+og:image: sims/weather-station-layout/weather-station-layout.png
+twitter:image: sims/weather-station-layout/weather-station-layout.png
 social:
    cards: false
 quality_score: 0

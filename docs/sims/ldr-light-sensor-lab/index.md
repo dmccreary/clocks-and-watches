@@ -1,9 +1,9 @@
 ---
 title: LDR Light Sensor Lab
 description: Use the voltage divider formula to predict the ADC reading of a light-dependent resistor as the room brightness and the fixed resistor change.
-image: /sims/ldr-light-sensor-lab/ldr-light-sensor-lab.png
-og:image: /sims/ldr-light-sensor-lab/ldr-light-sensor-lab.png
-twitter:image: /sims/ldr-light-sensor-lab/ldr-light-sensor-lab.png
+image: sims/ldr-light-sensor-lab/ldr-light-sensor-lab.png
+og:image: sims/ldr-light-sensor-lab/ldr-light-sensor-lab.png
+twitter:image: sims/ldr-light-sensor-lab/ldr-light-sensor-lab.png
 social:
    cards: false
 quality_score: 0

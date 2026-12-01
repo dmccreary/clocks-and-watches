@@ -1,9 +1,9 @@
 ---
 title: NTP Stratum Hierarchy
 description: A vis-network tree showing how time flows from atomic clocks through stratum 1 and stratum 2 NTP servers to a Pico W, with a step-by-step request and reply that shows the four NTP timestamps and how network delay limits accuracy.
-image: /sims/ntp-stratum-hierarchy/ntp-stratum-hierarchy.png
-og:image: /sims/ntp-stratum-hierarchy/ntp-stratum-hierarchy.png
-twitter:image: /sims/ntp-stratum-hierarchy/ntp-stratum-hierarchy.png
+image: sims/ntp-stratum-hierarchy/ntp-stratum-hierarchy.png
+og:image: sims/ntp-stratum-hierarchy/ntp-stratum-hierarchy.png
+twitter:image: sims/ntp-stratum-hierarchy/ntp-stratum-hierarchy.png
 social:
    cards: false
 quality_score: 100

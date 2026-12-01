@@ -1,9 +1,9 @@
 ---
 title: Sync Interval Calculator
 description: A Chart.js sawtooth chart of clock error over three days that grows between NTP syncs and drops to zero at each sync, with sliders for drift and sync interval.
-image: /sims/sync-interval-calculator/sync-interval-calculator.png
-og:image: /sims/sync-interval-calculator/sync-interval-calculator.png
-twitter:image: /sims/sync-interval-calculator/sync-interval-calculator.png
+image: sims/sync-interval-calculator/sync-interval-calculator.png
+og:image: sims/sync-interval-calculator/sync-interval-calculator.png
+twitter:image: sims/sync-interval-calculator/sync-interval-calculator.png
 social:
    cards: false
 quality_score: 100

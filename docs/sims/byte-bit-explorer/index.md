@@ -1,9 +1,9 @@
 ---
 title: Byte Bit Explorer
 description: Toggle the eight bits of a byte, apply set, clear and shift operations, predict the result, and watch the byte go onto a wire MSB-first or LSB-first.
-image: /sims/byte-bit-explorer/byte-bit-explorer.png
-og:image: /sims/byte-bit-explorer/byte-bit-explorer.png
-twitter:image: /sims/byte-bit-explorer/byte-bit-explorer.png
+image: sims/byte-bit-explorer/byte-bit-explorer.png
+og:image: sims/byte-bit-explorer/byte-bit-explorer.png
+twitter:image: sims/byte-bit-explorer/byte-bit-explorer.png
 social:
    cards: false
 quality_score: 0

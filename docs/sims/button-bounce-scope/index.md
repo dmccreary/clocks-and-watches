@@ -1,9 +1,9 @@
 ---
 title: Button Bounce Oscilloscope
 description: "A single-shot oscilloscope captures contact bounce on every press; adjust the debounce window and a 0.1 uF hardware filter until one press counts once."
-image: /sims/button-bounce-scope/button-bounce-scope.png
-og:image: /sims/button-bounce-scope/button-bounce-scope.png
-twitter:image: /sims/button-bounce-scope/button-bounce-scope.png
+image: sims/button-bounce-scope/button-bounce-scope.png
+og:image: sims/button-bounce-scope/button-bounce-scope.png
+twitter:image: sims/button-bounce-scope/button-bounce-scope.png
 social:
    cards: false
 quality_score: 100

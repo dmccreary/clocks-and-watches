@@ -1,9 +1,9 @@
 ---
 title: Greeting Decision Path
 description: "Trace an if/elif/else chain that picks a greeting from the hour, one test at a time, and see how reordering the tests changes the answer."
-image: /sims/greeting-decision-path/greeting-decision-path.png
-og:image: /sims/greeting-decision-path/greeting-decision-path.png
-twitter:image: /sims/greeting-decision-path/greeting-decision-path.png
+image: sims/greeting-decision-path/greeting-decision-path.png
+og:image: sims/greeting-decision-path/greeting-decision-path.png
+twitter:image: sims/greeting-decision-path/greeting-decision-path.png
 social:
    cards: false
 quality_score: 100

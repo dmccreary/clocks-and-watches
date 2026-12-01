@@ -1,9 +1,9 @@
 ---
 title: NeoPixel Digit Layout
 description: A seven-segment digit built from a 14-pixel NeoPixel strip. Click segments to see their pixels, choose a digit to see which pixels light, show the strip's path, design your own wiring order, and copy it as a Python SEG_PIXELS list.
-image: /sims/neopixel-digit-layout/neopixel-digit-layout.png
-og:image: /sims/neopixel-digit-layout/neopixel-digit-layout.png
-twitter:image: /sims/neopixel-digit-layout/neopixel-digit-layout.png
+image: sims/neopixel-digit-layout/neopixel-digit-layout.png
+og:image: sims/neopixel-digit-layout/neopixel-digit-layout.png
+twitter:image: sims/neopixel-digit-layout/neopixel-digit-layout.png
 social:
    cards: false
 quality_score: 100

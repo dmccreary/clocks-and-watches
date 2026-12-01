@@ -1,9 +1,9 @@
 ---
 title: LED Resistor Calculator
 description: Choose an LED color, a 3.3 V or 5 V supply, and a standard resistor to see the LED current, its brightness, a warning above 20 mA, and the resistor you would need for 10 mA.
-image: /sims/led-resistor-calculator/led-resistor-calculator.png
-og:image: /sims/led-resistor-calculator/led-resistor-calculator.png
-twitter:image: /sims/led-resistor-calculator/led-resistor-calculator.png
+image: sims/led-resistor-calculator/led-resistor-calculator.png
+og:image: sims/led-resistor-calculator/led-resistor-calculator.png
+twitter:image: sims/led-resistor-calculator/led-resistor-calculator.png
 social:
    cards: false
 quality_score: 100

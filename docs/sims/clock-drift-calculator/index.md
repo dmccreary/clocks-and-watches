@@ -1,9 +1,9 @@
 ---
 title: Drift Calculator
 description: A Chart.js line chart of accumulated drift versus days for a Pico crystal, a DS1307, a DS3231, and a custom ppm value, with the days until each clock is one minute off.
-image: /sims/clock-drift-calculator/clock-drift-calculator.png
-og:image: /sims/clock-drift-calculator/clock-drift-calculator.png
-twitter:image: /sims/clock-drift-calculator/clock-drift-calculator.png
+image: sims/clock-drift-calculator/clock-drift-calculator.png
+og:image: sims/clock-drift-calculator/clock-drift-calculator.png
+twitter:image: sims/clock-drift-calculator/clock-drift-calculator.png
 social:
    cards: false
 quality_score: 100

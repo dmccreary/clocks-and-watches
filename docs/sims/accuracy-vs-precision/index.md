@@ -1,9 +1,9 @@
 ---
 title: Accuracy vs Precision Targets
 description: A dartboard target where the bullseye is the true time and each dot is a clock reading. Bias and spread sliders show the difference between an accurate clock and a precise one.
-image: /sims/accuracy-vs-precision/accuracy-vs-precision.png
-og:image: /sims/accuracy-vs-precision/accuracy-vs-precision.png
-twitter:image: /sims/accuracy-vs-precision/accuracy-vs-precision.png
+image: sims/accuracy-vs-precision/accuracy-vs-precision.png
+og:image: sims/accuracy-vs-precision/accuracy-vs-precision.png
+twitter:image: sims/accuracy-vs-precision/accuracy-vs-precision.png
 social:
    cards: false
 quality_score: 100

@@ -1,9 +1,9 @@
 ---
 title: Sampling Rate Explorer
 description: Sample a sine wave at different rates and bit depths to see the Nyquist limit, aliasing, and the bytes per second each choice costs.
-image: /sims/sampling-rate-explorer/sampling-rate-explorer.png
-og:image: /sims/sampling-rate-explorer/sampling-rate-explorer.png
-twitter:image: /sims/sampling-rate-explorer/sampling-rate-explorer.png
+image: sims/sampling-rate-explorer/sampling-rate-explorer.png
+og:image: sims/sampling-rate-explorer/sampling-rate-explorer.png
+twitter:image: sims/sampling-rate-explorer/sampling-rate-explorer.png
 social:
    cards: false
 quality_score: 0

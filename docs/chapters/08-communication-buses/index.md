@@ -1,6 +1,6 @@
 ---
-title: Communication Buses: I2C, SPI, and UART
-description: I2C, SPI, and UART: how chips communicate, with pins, addressing, speed, bit ordering, and signal integrity.
+title: "Communication Buses: I2C, SPI, and UART"
+description: "I2C, SPI, and UART: how chips communicate, with pins, addressing, speed, bit ordering, and signal integrity."
 generated_by: claude skill chapter-content-generator
 date: 2026-09-28 14:36:05
 version: 1.10

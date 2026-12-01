@@ -1,9 +1,9 @@
 ---
 title: Timezone Converter
 description: Convert UTC to local time for seven time zones using integer second arithmetic, with a world map of time-zone bands, a DST toggle, highlighted date rollovers, and a Predict mode.
-image: /sims/timezone-converter/timezone-converter.png
-og:image: /sims/timezone-converter/timezone-converter.png
-twitter:image: /sims/timezone-converter/timezone-converter.png
+image: sims/timezone-converter/timezone-converter.png
+og:image: sims/timezone-converter/timezone-converter.png
+twitter:image: sims/timezone-converter/timezone-converter.png
 social:
    cards: false
 quality_score: 100

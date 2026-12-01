@@ -1,9 +1,9 @@
 ---
 title: Digit Scaling Explorer
 description: Scale an 8 by 8 font up to 6 times on a 128 by 64 OLED preview and see when the text becomes too wide for the screen.
-image: /sims/digit-scaling-explorer/digit-scaling-explorer.png
-og:image: /sims/digit-scaling-explorer/digit-scaling-explorer.png
-twitter:image: /sims/digit-scaling-explorer/digit-scaling-explorer.png
+image: sims/digit-scaling-explorer/digit-scaling-explorer.png
+og:image: sims/digit-scaling-explorer/digit-scaling-explorer.png
+twitter:image: sims/digit-scaling-explorer/digit-scaling-explorer.png
 social:
    cards: false
 quality_score: 0

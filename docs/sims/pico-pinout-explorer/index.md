@@ -1,9 +1,9 @@
 ---
 title: Pico Pinout Explorer
 description: "An interactive Raspberry Pi Pico pinout: hover a pin for its GP number, physical number and functions, click it for MicroPython code, filter by bus, and quiz yourself."
-image: /sims/pico-pinout-explorer/pico-pinout-explorer.png
-og:image: /sims/pico-pinout-explorer/pico-pinout-explorer.png
-twitter:image: /sims/pico-pinout-explorer/pico-pinout-explorer.png
+image: sims/pico-pinout-explorer/pico-pinout-explorer.png
+og:image: sims/pico-pinout-explorer/pico-pinout-explorer.png
+twitter:image: sims/pico-pinout-explorer/pico-pinout-explorer.png
 social:
    cards: false
 quality_score: 100

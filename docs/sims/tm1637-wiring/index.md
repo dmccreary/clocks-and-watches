@@ -1,9 +1,9 @@
 ---
 title: TM1637 Wiring Diagram
 description: Connect the four pins of a TM1637 display module to the correct Raspberry Pi Pico pins; correct wires lock in and the display lights up 12:34.
-image: /sims/tm1637-wiring/tm1637-wiring.png
-og:image: /sims/tm1637-wiring/tm1637-wiring.png
-twitter:image: /sims/tm1637-wiring/tm1637-wiring.png
+image: sims/tm1637-wiring/tm1637-wiring.png
+og:image: sims/tm1637-wiring/tm1637-wiring.png
+twitter:image: sims/tm1637-wiring/tm1637-wiring.png
 social:
    cards: false
 quality_score: 0

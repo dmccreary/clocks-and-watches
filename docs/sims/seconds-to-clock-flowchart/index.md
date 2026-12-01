@@ -1,9 +1,9 @@
 ---
 title: Seconds-to-Clock Flowchart
 description: Step a number of seconds since midnight through a six-box flowchart that uses whole-number division and remainders to produce an hours:minutes:seconds clock reading.
-image: /sims/seconds-to-clock-flowchart/seconds-to-clock-flowchart.png
-og:image: /sims/seconds-to-clock-flowchart/seconds-to-clock-flowchart.png
-twitter:image: /sims/seconds-to-clock-flowchart/seconds-to-clock-flowchart.png
+image: sims/seconds-to-clock-flowchart/seconds-to-clock-flowchart.png
+og:image: sims/seconds-to-clock-flowchart/seconds-to-clock-flowchart.png
+twitter:image: sims/seconds-to-clock-flowchart/seconds-to-clock-flowchart.png
 social:
    cards: false
 quality_score: 100

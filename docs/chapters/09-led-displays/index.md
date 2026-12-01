@@ -1,6 +1,6 @@
 ---
 title: LED Displays and the First Digital Clock
-description: Seven-segment LED displays and the TM1637 driver: build a digital clock with a flashing colon, plus MAX7219, LCD1602, and addressable LEDs.
+description: "Seven-segment LED displays and the TM1637 driver: build a digital clock with a flashing colon, plus MAX7219, LCD1602, and addressable LEDs."
 generated_by: claude skill chapter-content-generator
 date: 2026-09-28 14:37:22
 version: 1.10

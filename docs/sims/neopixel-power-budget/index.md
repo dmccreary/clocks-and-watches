@@ -1,9 +1,9 @@
 ---
 title: NeoPixel Power Budget
 description: Light pixels on a virtual NeoPixel strip, choose the color, length, and brightness, and watch a gauge compare the total current with the 500 mA USB limit, with the power formula shown with the numbers filled in.
-image: /sims/neopixel-power-budget/neopixel-power-budget.png
-og:image: /sims/neopixel-power-budget/neopixel-power-budget.png
-twitter:image: /sims/neopixel-power-budget/neopixel-power-budget.png
+image: sims/neopixel-power-budget/neopixel-power-budget.png
+og:image: sims/neopixel-power-budget/neopixel-power-budget.png
+twitter:image: sims/neopixel-power-budget/neopixel-power-budget.png
 social:
    cards: false
 quality_score: 100

@@ -1,6 +1,6 @@
 ---
 title: Sound, Alarms, and Timers
-description: Sound and timing features: PWM tones, piezo buzzers, I2S audio, alarms with snooze, stopwatches, countdown timers, and world clocks.
+description: "Sound and timing features: PWM tones, piezo buzzers, I2S audio, alarms with snooze, stopwatches, countdown timers, and world clocks."
 generated_by: claude skill chapter-content-generator
 date: 2026-09-28 14:49:45
 version: 1.10

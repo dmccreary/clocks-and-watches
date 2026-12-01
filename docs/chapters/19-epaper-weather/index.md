@@ -1,6 +1,6 @@
 ---
 title: E-Paper and Weather Displays
-description: E-paper displays: bistable technology, full and partial refresh, ghosting, and a weather station showing time, temperature, humidity, and forecast.
+description: "E-paper displays: bistable technology, full and partial refresh, ghosting, and a weather station showing time, temperature, humidity, and forecast."
 generated_by: claude skill chapter-content-generator
 date: 2026-09-28 14:52:51
 version: 1.10

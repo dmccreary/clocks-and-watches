@@ -1,9 +1,9 @@
 ---
 title: DS3231 Register Map
 description: An interactive map of the DS3231 real-time clock registers 0x00 to 0x12 showing each byte in hex, binary, and decoded form, with bit-field details, live BCD values, and a decoding quiz.
-image: /sims/ds3231-register-map/ds3231-register-map.png
-og:image: /sims/ds3231-register-map/ds3231-register-map.png
-twitter:image: /sims/ds3231-register-map/ds3231-register-map.png
+image: sims/ds3231-register-map/ds3231-register-map.png
+og:image: sims/ds3231-register-map/ds3231-register-map.png
+twitter:image: sims/ds3231-register-map/ds3231-register-map.png
 social:
    cards: false
 quality_score: 100

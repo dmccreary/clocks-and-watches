@@ -1,9 +1,9 @@
 ---
 title: Bus Speed Race
 description: Compare how long UART, I2C and SPI take to send one full screen of pixels to three different displays, on a logarithmic time axis.
-image: /sims/bus-speed-race/bus-speed-race.png
-og:image: /sims/bus-speed-race/bus-speed-race.png
-twitter:image: /sims/bus-speed-race/bus-speed-race.png
+image: sims/bus-speed-race/bus-speed-race.png
+og:image: sims/bus-speed-race/bus-speed-race.png
+twitter:image: sims/bus-speed-race/bus-speed-race.png
 social:
    cards: false
 quality_score: 0

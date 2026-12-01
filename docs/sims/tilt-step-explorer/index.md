@@ -1,9 +1,9 @@
 ---
 title: Tilt and Step Explorer
 description: Drag a 3D watch to see gravity move between the accelerometer's x, y and z axes, then tune a step counter's threshold and minimum time between steps on a simulated walk.
-image: /sims/tilt-step-explorer/tilt-step-explorer.png
-og:image: /sims/tilt-step-explorer/tilt-step-explorer.png
-twitter:image: /sims/tilt-step-explorer/tilt-step-explorer.png
+image: sims/tilt-step-explorer/tilt-step-explorer.png
+og:image: sims/tilt-step-explorer/tilt-step-explorer.png
+twitter:image: sims/tilt-step-explorer/tilt-step-explorer.png
 social:
    cards: false
 quality_score: 0
